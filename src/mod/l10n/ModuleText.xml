@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MODULE_RESOURCE_REPLACEMENT_NAME" Language="ko_KR">
+			<Text>자원 대체</Text>
+		</Replace>
+		<Replace Tag="LOC_MODULE_RESOURCE_REPLACEMENT_DESCRIPTION" Language="ko_KR">
+			<Text>시대가 바뀔 때 사라지는 자원의 자리에 같은 지형에 나올 수 있는 다른 자원을 배치합니다.</Text>
+		</Replace>
+	</LocalizedText>
+</Database>

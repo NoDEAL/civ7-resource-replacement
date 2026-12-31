@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_RESOURCE_REPLACEMENT_NAME">
+			<Text>Resource Replacement</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_RESOURCE_REPLACEMENT_DESCRIPTION">
+			<Text>When a resource disappears at an age transition, another resource that can appear on the same terrain takes its place.</Text>
+		</Row>
+	</EnglishText>
+</Database>
