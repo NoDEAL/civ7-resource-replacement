@@ -14,7 +14,7 @@ const gameRoot = process.env.CIV7_GAME_ROOT ?? "C:/Program Files (x86)/Steam/ste
 const relative = 'scripts/age-transition-post-load.js';
 
 let script = fs.readFileSync(path.join(gameRoot, 'Base/modules/base-standard', relative), 'utf8');
-const fill = fs.readFileSync(path.join(root, 'src/fill-emptied-plots.js'), 'utf8');
+const fill = fs.readFileSync(path.join(root, 'src/fill-emptied-plots.js'), 'utf8').replaceAll('\r\n', '\n');
 
 // 정확히 한 번 나오는 자리만 고친다. 패치로 원본이 바뀌었으면 잘못 만들지 말고 멈춘다.
 function insert(anchor, replacement) {
